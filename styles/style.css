@@ -78,13 +78,14 @@ nav > a {
     font-size: 48px;
     font-weight: 700;
     margin-bottom: 20px;
-    color: #000;
-    line-height: 1.1;
+    color: white;
+    font-family: 'Arial', sans-serif;
+
 }
 
 .contact-left p {
     font-size: 14px;
-    color: #333;
+    color: white;
     line-height: 1.6;
 }
 
