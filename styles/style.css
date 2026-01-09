@@ -1,6 +1,7 @@
 * {
     margin: 0;
     padding: 0;
+    
 }
    
 body { 
@@ -386,6 +387,8 @@ button {
   color: #ffffff;
   padding: 40px 0 20px 0;
   font-family:  'Arial', sans-serif;
+   width: 100%;
+  
 }
 
 .footer-container {
@@ -461,4 +464,9 @@ button {
 }
 #textoo {
     color: white;
+}
+
+#techschool {
+    color: white;
+    font-size: 20px;
 }
